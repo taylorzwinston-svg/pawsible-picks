@@ -15,4 +15,4 @@ Static affiliate content site (plain HTML + one CSS file, no build step) with bu
 1. **Replace `taylorzw-20`** in every Amazon link with your real Amazon Associates tracking ID, e.g.
    `grep -rl 'taylorzw-20' . | xargs sed -i 's/taylorzw-20/yourrealtag-20/g'`
 2. Replace `USERNAME` in `robots.txt` and `sitemap.xml` with your GitHub username (or your custom domain base URL).
-3. Replace `contact@YOUR-DOMAIN` in `contact.html` with a real contact address.
+3. Contact address in `contact.html` is set to the site owner's email; change it there if needed.
