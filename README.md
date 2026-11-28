@@ -5,7 +5,7 @@ Static affiliate content site (plain HTML + one CSS file, no build step) with bu
 ## Contents
 
 - `index.html` - home page with links to every guide
-- `guides/` - four buying guides (dog beds, cat litter boxes, automatic feeders, heavy-chewer toys)
+- `guides/` - eight buying guides (dog beds, cat litter boxes, automatic feeders, heavy-chewer toys, cat trees and scratching posts, dog harness vs collar, pet water fountains, dog crates)
 - `about.html`, `disclosure.html`, `privacy.html`, `contact.html`, `404.html`
 - `assets/style.css` - shared stylesheet
 - `robots.txt`, `sitemap.xml`
