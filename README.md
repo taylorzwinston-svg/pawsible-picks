@@ -1,0 +1,18 @@
+# Pawsible Picks
+
+Static affiliate content site (plain HTML + one CSS file, no build step) with buying guides for dog and cat supplies. Designed for GitHub Pages; all internal links are relative so it works from a project subpath.
+
+## Contents
+
+- `index.html` - home page with links to every guide
+- `guides/` - four buying guides (dog beds, cat litter boxes, automatic feeders, heavy-chewer toys)
+- `about.html`, `disclosure.html`, `privacy.html`, `contact.html`, `404.html`
+- `assets/style.css` - shared stylesheet
+- `robots.txt`, `sitemap.xml`
+
+## Before publishing
+
+1. **Replace `YOURTAG-20`** in every Amazon link with your real Amazon Associates tracking ID, e.g.
+   `grep -rl 'YOURTAG-20' . | xargs sed -i 's/YOURTAG-20/yourrealtag-20/g'`
+2. Replace `USERNAME` in `robots.txt` and `sitemap.xml` with your GitHub username (or your custom domain base URL).
+3. Replace `contact@YOUR-DOMAIN` in `contact.html` with a real contact address.
