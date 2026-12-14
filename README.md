@@ -10,9 +10,11 @@ Static affiliate content site (plain HTML + one CSS file, no build step) with bu
 - `assets/style.css` - shared stylesheet
 - `robots.txt`, `sitemap.xml`
 
-## Before publishing
+## Current setup
 
-1. **Replace `taylorzw-20`** in every Amazon link with your real Amazon Associates tracking ID, e.g.
-   `grep -rl 'taylorzw-20' . | xargs sed -i 's/taylorzw-20/yourrealtag-20/g'`
-2. Replace `USERNAME` in `robots.txt` and `sitemap.xml` with your GitHub username (or your custom domain base URL).
-3. Contact address in `contact.html` is set to the site owner's email; change it there if needed.
+- Live at https://pawsible-picks.com (custom domain via the `CNAME` file; HTTPS enforced in GitHub Pages settings).
+- Amazon Associates tracking ID for this site: `taylorzwpets-20`. To change it later:
+  `grep -rl 'taylorzwpets-20' . | xargs sed -i 's/taylorzwpets-20/new-tag-20/g'`
+- Every page has a `<link rel="canonical">` to https://pawsible-picks.com/... and the Cloudflare Web Analytics beacon for this domain.
+- Keep these files/tags: `CNAME`, `googlea61a34234d56ee67.html` (Google Search Console), and the `p:domain_verify` meta tag in `index.html` (Pinterest).
+- Contact address in `contact.html` is the site owner's email.
