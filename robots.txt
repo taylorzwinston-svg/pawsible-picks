@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://taylorzwinston-svg.github.io/pawsible-picks/sitemap.xml
+Sitemap: https://pawsible-picks.com/sitemap.xml
