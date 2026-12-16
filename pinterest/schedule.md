@@ -19,4 +19,9 @@ Already posted: everything not listed here. Do not repost.
 - 1/2 spring-camping-checklist-v2, car-camping-essentials-v2
 - 1/3 rain-gear-for-camping-and-hiking-v2, camp-kitchen-checklist-v3a
 - 1/4 spring-camping-checklist-v3a, car-camping-essentials-v3a
-- 1/5 rain-gear-for-camping-and-hiking-v3a
+- 1/5 rain-gear-for-camping-and-hiking-v3a, how-to-clean-a-pet-water-fountain-v2
+- 1/6 camping-with-a-dog-checklist-v2, dog-crate-training-mistakes-v2
+- 1/7 how-to-dry-and-store-a-tent-v2, how-to-wash-a-sleeping-bag-v2
+- 1/8 how-to-clean-a-pet-water-fountain-v3a, camping-with-a-dog-checklist-v3a
+- 1/9 dog-crate-training-mistakes-v3a, how-to-dry-and-store-a-tent-v3a
+- 1/10 how-to-wash-a-sleeping-bag-v3a
